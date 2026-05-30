@@ -1,0 +1,112 @@
+[
+  {
+    "id": "chen2025fairscale",
+    "title": "FairScale: Scalable Fairness Constraints for Large Language Models",
+    "authors": ["Alice Chen", "David Osei", "Mei Zhang"],
+    "venue": "ICML 2025",
+    "year": 2025,
+    "abstract": "We present FairScale, a framework for enforcing demographic fairness constraints during the fine-tuning of large language models at scale, achieving up to 40% reduction in bias metrics with less than 2% drop in downstream task performance.",
+    "links": {
+      "pdf": "#",
+      "arxiv": "#",
+      "code": "#"
+    },
+    "tags": ["Fairness", "LLM", "NLP"]
+  },
+  {
+    "id": "park2025sim2real",
+    "title": "Bridging the Sim-to-Real Gap via Adaptive Domain Randomization",
+    "authors": ["James Park", "Alice Chen"],
+    "venue": "ICLR 2025",
+    "year": 2025,
+    "abstract": "We propose an adaptive domain randomization strategy that automatically tunes simulation parameters using real-world feedback, significantly reducing the sim-to-real gap for robot manipulation tasks.",
+    "links": {
+      "pdf": "#",
+      "arxiv": "#",
+      "code": "#"
+    },
+    "tags": ["Reinforcement Learning", "Robotics", "Sim-to-Real"]
+  },
+  {
+    "id": "kim2024calibration",
+    "title": "Post-Hoc Calibration under Distribution Shift",
+    "authors": ["Sara Kim", "Bob Li", "Alice Chen"],
+    "venue": "NeurIPS 2024",
+    "year": 2024,
+    "abstract": "We study how post-hoc calibration methods behave under covariate shift and propose a reweighted temperature scaling approach that maintains calibration without access to the target distribution during training.",
+    "links": {
+      "pdf": "#",
+      "arxiv": "#"
+    },
+    "tags": ["Calibration", "Robustness", "Uncertainty"]
+  },
+  {
+    "id": "zhang2024align",
+    "title": "Alignment via Self-Play: Improving LLM Helpfulness without Human Feedback",
+    "authors": ["Mei Zhang", "Alice Chen"],
+    "venue": "ACL 2024",
+    "year": 2024,
+    "abstract": "We introduce a self-play based alignment approach where a language model iteratively refines its own outputs by acting as both generator and critic, improving helpfulness scores comparable to RLHF without costly human annotations.",
+    "links": {
+      "pdf": "#",
+      "arxiv": "#",
+      "code": "#"
+    },
+    "tags": ["Alignment", "LLM", "NLP", "RLHF"]
+  },
+  {
+    "id": "li2024prune",
+    "title": "Structured Pruning for Efficient Transformer Inference",
+    "authors": ["Bob Li", "Sara Kim"],
+    "venue": "ECCV 2024",
+    "year": 2024,
+    "abstract": "We present a structured pruning method for vision transformers that selectively removes attention heads and MLP neurons based on importance scores derived from task-specific activations, achieving 3× speedup with minimal accuracy loss.",
+    "links": {
+      "pdf": "#",
+      "arxiv": "#",
+      "code": "#"
+    },
+    "tags": ["Efficient ML", "Transformers", "Pruning"]
+  },
+  {
+    "id": "russo2023continual",
+    "title": "Hierarchical Task-Agnostic Continual Learning",
+    "authors": ["Elena Russo", "Alice Chen"],
+    "venue": "NeurIPS 2023",
+    "year": 2023,
+    "abstract": "We propose a hierarchical memory architecture for continual learning that separates fast and slow adaptation pathways, significantly reducing catastrophic forgetting across diverse task sequences.",
+    "links": {
+      "pdf": "#",
+      "arxiv": "#"
+    },
+    "tags": ["Continual Learning", "Memory", "Catastrophic Forgetting"]
+  },
+  {
+    "id": "hassan2023causal",
+    "title": "Identifiable Causal Representations from Interventional Data",
+    "authors": ["Omar Hassan", "Alice Chen"],
+    "venue": "ICML 2023",
+    "year": 2023,
+    "abstract": "We establish identifiability conditions for causal latent representations learned from interventional distributions, providing theoretical guarantees for disentangled causal factors without full knowledge of the causal graph.",
+    "links": {
+      "pdf": "#",
+      "arxiv": "#",
+      "code": "#"
+    },
+    "tags": ["Causal Inference", "Representation Learning", "Identifiability"]
+  },  
+  {
+    "id": "hassan2023causal",
+    "title": "Identifiable Causal Representations from Interventional Data",
+    "authors": ["Omar Hassan", "Alice Chen"],
+    "venue": "ICML 2023",
+    "year": 2027,
+    "abstract": "We establish identifiability conditions for causal latent representations learned from interventional distributions, providing theoretical guarantees for disentangled causal factors without full knowledge of the causal graph.",
+    "links": {
+      "pdf": "#",
+      "arxiv": "#",
+      "code": "#"
+    },
+    "tags": ["Causal Inference", "Representation Learning", "Identifiability"]
+  }
+]

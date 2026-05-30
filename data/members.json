@@ -1,0 +1,105 @@
+[
+  {
+    "id": "sylo",
+    "name": "Dr. Shao-Yuan Lo",
+    "role": "boss",
+    "title": "Assistant Professor",
+    "department": "Department of Computer Science",
+    "university": "National Taiwan University",
+    "bio": "Alice leads the Horizon Research Lab with a focus on machine learning systems and human-AI interaction. She received her PhD from MIT and was a postdoctoral researcher at Stanford before joining State University.",
+    "email": "achen@stateuniversity.edu",
+    "photo": "/images/members/sylo.jpg",
+    "links": {
+      "website": "https://shaoyuanlo.github.io/",
+      "scholar": "#",
+      "twitter": "#"
+    },
+    "interests": ["Machine Learning", "Human-AI Interaction", "Fairness & Robustness"]
+  },
+  {
+    "id": "paddylee",
+    "name": "Paddy Yu-Syuan Lee",
+    "role": "bs",
+    "title": "Junior Student",
+    "department": "Department of Computer Science",
+    "university": "National Taiwan University",
+    "bio": "Alice leads the Horizon Research Lab with a focus on machine learning systems and human-AI interaction. She received her PhD from MIT and was a postdoctoral researcher at Stanford before joining State University.",
+    "email": "achen@stateuniversity.edu",
+    "photo": "/images/members/paddylee.png",
+    "links": {
+      "website": "https://pqweraddy.github.io/hq",
+      "scholar": "#",
+      "twitter": "#",
+      "linkedin": "https://www.linkedin.com/in/paddylee/"
+    },
+    "interests": ["Machine Learning", "Human-AI Interaction", "Fairness & Robustness"]
+  },
+  {
+    "id": "hongyx",
+    "name": "Yi-Hsin Hong",
+    "role": "ms",
+    "title": "Master's Student",
+    "department": "Department of Computer Science",
+    "university": "National Taiwan University",
+    "bio": "Alice leads the Horizon Research Lab with a focus on machine learning systems and human-AI interaction. She received her PhD from MIT and was a postdoctoral researcher at Stanford before joining State University.",
+    "email": "achen@stateuniversity.edu",
+    "photo": "/images/members/placeholder.png",
+    "links": {
+      "website": "#",
+      "scholar": "#",
+      "twitter": "#"
+    },
+    "interests": ["Machine Learning", "Human-AI Interaction", "Fairness & Robustness"]
+  },
+  {
+    "id": "lightningfarter",
+    "name": "Sheng-Yuan Chang",
+    "role": "bs",
+    "title": "Junior Student",
+    "department": "Department of Computer Science",
+    "university": "National Taiwan University",
+    "bio": "Alice leads the Horizon Research Lab with a focus on machine learning systems and human-AI interaction. She received her PhD from MIT and was a postdoctoral researcher at Stanford before joining State University.",
+    "email": "achen@stateuniversity.edu",
+    "photo": "/images/members/placeholder.png",
+    "links": {
+      "website": "#",
+      "scholar": "#",
+      "twitter": "#"
+    },
+    "interests": ["Machine Learning", "Human-AI Interaction", "Fairness & Robustness"]
+  },
+  {
+    "id": "lemonilemon",
+    "name": "Meng-Heng Tsai",
+    "role": "bs",
+    "title": "Junior Student",
+    "department": "Department of Computer Science",
+    "university": "National Taiwan University",
+    "bio": "Alice leads the Horizon Research Lab with a focus on machine learning systems and human-AI interaction. She received her PhD from MIT and was a postdoctoral researcher at Stanford before joining State University.",
+    "email": "achen@stateuniversity.edu",
+    "photo": "/images/members/placeholder.png",
+    "links": {
+      "website": "#",
+      "scholar": "#",
+      "twitter": "#"
+    },
+    "interests": ["Machine Learning", "Human-AI Interaction", "Fairness & Robustness"]
+  },
+  {
+    "id": "stanfc",
+    "name": "Stanley Chen",
+    "role": "bs",
+    "title": "Senior Student",
+    "department": "Department of Computer Science",
+    "university": "National Taiwan University",
+    "bio": "Alice leads the Horizon Research Lab with a focus on machine learning systems and human-AI interaction. She received her PhD from MIT and was a postdoctoral researcher at Stanford before joining State University.",
+    "email": "achen@stateuniversity.edu",
+    "photo": "/images/members/placeholder.png",
+    "links": {
+      "website": "#",
+      "scholar": "#",
+      "twitter": "#"
+    },
+    "interests": ["Machine Learning", "Human-AI Interaction", "Fairness & Robustness"]
+  }
+]
